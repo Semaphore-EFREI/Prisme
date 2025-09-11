@@ -1,0 +1,1 @@
+Ce code récupère un code de 32 bits avec en plus 2 bits de débuts et 2 bits de fin puis le transmet en broadcast Bleutooth sous le nom de SEMA
