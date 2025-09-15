@@ -17,4 +17,4 @@ set confirm off
 set confirm on
 
 # Load application symbols
-file C:/Users/baptc/OneDrive/Documents/Semaphore/test_esp-idf/test-ble/build/bootloader/bootloader.elf
+file C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/build/bootloader/bootloader.elf

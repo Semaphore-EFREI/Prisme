@@ -1,4 +1,4 @@
-/* * Data converted from C:/Users/baptc/OneDrive/Documents/Semaphore/test_esp-idf/test-ble/build/esp-idf/mbedtls/x509_crt_bundle
+/* * Data converted from C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/build/esp-idf/mbedtls/x509_crt_bundle
  */
 .data
 #if !defined (__APPLE__) && !defined (__linux__)

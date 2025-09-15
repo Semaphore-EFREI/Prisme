@@ -1,6 +1,6 @@
 /* Automatically generated file; DO NOT EDIT */
 /* Espressif IoT Development Framework Linker Script */
-/* Generated from: C:\Users\baptc\OneDrive\Documents\Semaphore\test_esp-idf\test-ble\build\esp-idf\esp_system\ld\sections.ld.in */
+/* Generated from: C:\Users\baptc\OneDrive\Documents\Semaphore\git\Prisme\ESP_IDF\test-ble\build\esp-idf\esp_system\ld\sections.ld.in */
 
 /*
 
