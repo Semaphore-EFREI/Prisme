@@ -2452,6 +2452,80 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 157.48 27.94)
+		(end 247.65 107.95)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 255 0 19 1)
+		)
+		(fill
+			(type color)
+			(color 255 212 220 0.23)
+		)
+		(uuid 175b4183-c3c3-4d7e-be02-b9ac91c8dbca)
+	)
+	(rectangle
+		(start 115.57 16.51)
+		(end 143.51 95.25)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 7 255 0 1)
+		)
+		(fill
+			(type color)
+			(color 187 255 182 0.2)
+		)
+		(uuid 8653a473-d681-4f4f-8939-c162ecee45d0)
+	)
+	(rectangle
+		(start 20.32 64.77)
+		(end 54.61 82.55)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 23 255 1)
+		)
+		(fill
+			(type color)
+			(color 174 173 255 0.3)
+		)
+		(uuid d7289067-73f1-4c73-b1b5-c288e0db32e1)
+	)
+	(text "Alim et regulateur"
+		(exclude_from_sim no)
+		(at 125.73 93.726 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 3 131 11 1)
+			)
+		)
+		(uuid "2cfc9ff2-d742-478e-825a-2a1617276c2c")
+	)
+	(text "Quartz"
+		(exclude_from_sim no)
+		(at 24.384 66.802 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9b89f5ab-f9b6-4667-ac1c-482d18c2ba89")
+	)
+	(text "Tunning antena"
+		(exclude_from_sim no)
+		(at 235.966 31.496 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 17 1)
+			)
+		)
+		(uuid "c465ff20-72a3-40b3-a1bd-113e89825599")
+	)
 	(junction
 		(at 133.35 86.36)
 		(diameter 0)

@@ -10482,6 +10482,97 @@
 		(layer "Edge.Cuts")
 		(uuid "9e03b78a-44e4-486f-aaf2-61e5543de21e")
 	)
+	(gr_text "3.3V"
+		(at 43.65 87.592 90)
+		(layer "F.SilkS")
+		(uuid "4e4a1b62-f3cc-4694-8083-178fcec503a7")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MISO"
+		(at 56.35 87.592 90)
+		(layer "F.SilkS")
+		(uuid "5082cada-54c8-4717-bd59-268c10233c7c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 46.19 87.592 90)
+		(layer "F.SilkS")
+		(uuid "5c818974-9125-45c5-b6e0-af02a52affcb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MOSI"
+		(at 58.89 87.592 90)
+		(layer "F.SilkS")
+		(uuid "66411e5b-977f-4cb6-b036-0fb765751fc3")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "IRQ"
+		(at 48.73 87.592 90)
+		(layer "F.SilkS")
+		(uuid "b912a30f-5b39-4886-8cba-1e5ceb5c0663")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "SCLK"
+		(at 53.81 87.592 90)
+		(layer "F.SilkS")
+		(uuid "e1f6307c-c9cb-4957-acb7-31d4e9b15ed9")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CS\n"
+		(at 51.27 87.592 90)
+		(layer "F.SilkS")
+		(uuid "e254b451-a327-4338-a3ad-4671e502617d")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "MOSI"
 		(at 55.08 77.178 270)
 		(layer "B.SilkS")
@@ -12849,7 +12940,8 @@
 		)
 		(polygon
 			(pts
-				(xy 26.967949 59.144) (xy 74.765 59.144) (xy 75.109916 87.599518) (xy 26.886 87.338) (xy 26.761852 59.125264)
+				(xy 26.967949 59.144) (xy 88.379399 59.144) (xy 88.999391 110.293238) (xy 15.753379 109.896026)
+				(xy 15.525471 58.10378)
 			)
 		)
 		(filled_polygon
