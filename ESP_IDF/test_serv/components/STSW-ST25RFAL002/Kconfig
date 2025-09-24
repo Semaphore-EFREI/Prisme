@@ -1,0 +1,31 @@
+menu "ST25R3916 (RFAL)"
+
+config ST25R_SCLK_GPIO
+    int "GPIO SCLK"
+    default 12
+
+config ST25R_MOSI_GPIO
+    int "GPIO MOSI"
+    default 11
+
+config ST25R_MISO_GPIO
+    int "GPIO MISO"
+    default 13
+
+config ST25R_CS_GPIO
+    int "GPIO CS"
+    default 10
+
+config ST25R_IRQ_GPIO
+    int "GPIO IRQ"
+    default 9
+
+config ST25R_EN_GPIO
+    int "GPIO EN (-1 désactivé)"
+    default -1
+
+config ST25R_SPI_FREQ_HZ
+    int "Fréquence SPI (Hz)"
+    default 8000000
+
+endmenu

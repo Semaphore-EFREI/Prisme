@@ -1,12 +1,12 @@
 {
     "version":            "1.2",
     "project_name":       "test-ble",
-    "project_version":    "6bc5581-dirty",
+    "project_version":    "2ecd967-dirty",
     "project_path":       "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble",
     "idf_path":           "C:/Espressif/frameworks/esp-idf-v5.5-2",
     "build_dir":          "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/build",
     "config_file":        "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/sdkconfig",
-    "config_defaults":    "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/sdkconfig.defaults",
+    "config_defaults":    "",
     "bootloader_elf":     "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/build/bootloader/bootloader.elf",
     "app_elf":            "test-ble.elf",
     "app_bin":            "test-ble.bin",
@@ -850,7 +850,7 @@
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/build/esp-idf/main/libmain.a",
-            "sources": [ "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/main/example_ble_server_throughput.c", "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/main/AES.c" ],
+            "sources": [ "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/main/main.c", "C:/Users/baptc/OneDrive/Documents/Semaphore/git/Prisme/ESP_IDF/test-ble/main/AES.c" ],
             "include_dirs": [ "." ]
         },
         "mbedtls": {

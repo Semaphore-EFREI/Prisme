@@ -1,3 +1,5 @@
 ./ESP_IDF/test-ble/build
+./ESP_IDF/test_ST25R3916/build
 ./KiCad/pcb_test_ST25r9316/ST25r3916/ST25r3916-backups
 ./KiCad/pcb_esp32_test/pcb_esp32_test-backups
+./ESP_IDF/test_serv/build
