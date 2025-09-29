@@ -18,6 +18,7 @@
   ],
   "idf.flashType": "UART",
   "files.associations": {
-    "sdkconfig.h": "c"
+    "sdkconfig.h": "c",
+    "esp_log.h": "c"
   }
 }

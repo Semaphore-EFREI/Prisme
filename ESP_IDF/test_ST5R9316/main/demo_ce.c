@@ -16,21 +16,12 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include <stdio.h>                 // Fonctions standard C (snprintf, etc.)
-#include <string.h>                // memcpy/memset
-#include "freertos/FreeRTOS.h"     // Définitions FreeRTOS de base
-#include "freertos/task.h"         // API des tâches FreeRTOS
-#include "freertos/queue.h"        // Files FreeRTOS pour notifier depuis ISR
-#include "driver/gpio.h"           // API GPIO ESP-IDF (lecture niveau IRQ)
-#include "esp_log.h"               // Journalisation ESP-IDF
-#include "sdkconfig.h"             // Configuration générée (pins, options)
-#include "esp_sleep.h"             // Veille et réveil ESP-IDF
-
 #include "demo_ce.h"
+#include "utils.h"
 #include "rfal_rf.h"
 #include "rfal_nfca.h"
 #include "rfal_nfcf.h"
-#include "rfal_utils.h"
+#include "nfc_conf.h"
 
 /** @addtogroup X-CUBE-NFC6_Applications
  *  @{
@@ -133,8 +124,8 @@ static const uint8_t ndef_uri[] = { 0x00, 0x15,                      /* NDEF len
                                     0x6D, 0x2F, 0x73, 0x74, 0x32,
                                     0x35, 0x2D, 0x64, 0x65, 0x6D, 0x6F };
 
-const uint8_t *demoNdefFile = ndef_uri;
-uint32_t demoNdefFileLen = sizeof(ndef_uri);
+__WEAK const uint8_t *demoNdefFile = ndef_uri;
+__WEAK uint32_t demoNdefFileLen = sizeof(ndef_uri);
 
 /**
   * Ver : Indicates the NDEF mapping version <BR>
@@ -366,9 +357,9 @@ static uint16_t demoCeT3TCheck(uint8_t *cmdData, uint8_t *rspData, uint16_t rspD
   rspData[idx++] = RFAL_NFCF_CMD_READ_WITHOUT_ENCRYPTION + 1;
 
   /* NFCID 2 bytes */
-  if( RFAL_BYTECMP( gNfcfNfcid, &cmdData[ RFAL_NFCF_LENGTH_LEN + RFAL_NFCF_CMD_LEN ], RFAL_NFCF_NFCID2_LEN ) == 0 )
+  if( ST_BYTECMP( gNfcfNfcid, &cmdData[ RFAL_NFCF_LENGTH_LEN + RFAL_NFCF_CMD_LEN ], RFAL_NFCF_NFCID2_LEN ) == 0 )
   {
-    RFAL_MEMCPY( &rspData[idx], &gNfcfNfcid, RFAL_NFCF_NFCID2_LEN );
+    ST_MEMCPY( &rspData[idx], &gNfcfNfcid, RFAL_NFCF_NFCID2_LEN );
     idx += RFAL_NFCF_NFCID2_LEN;
   }
   else
@@ -443,13 +434,13 @@ static uint16_t demoCeT3TCheck(uint8_t *cmdData, uint8_t *rspData, uint16_t rspD
     if( blocknb[cnt] == 0x0000 )
     {
       /* Read information block */
-  RFAL_MEMCPY( &rspData[idx], InformationBlock, sizeof(InformationBlock));
+      ST_MEMCPY( &rspData[idx], InformationBlock, sizeof(InformationBlock));
       idx += sizeof(InformationBlock);
     }
     else
     {
       /* Read ndef block */
-  RFAL_MEMCPY( &rspData[idx], &ndefFile[2 + ((blocknb[cnt] - 1) * T3T_BLOCK_SIZE) ], T3T_BLOCK_SIZE);
+      ST_MEMCPY( &rspData[idx], &ndefFile[2 + ((blocknb[cnt] - 1) * T3T_BLOCK_SIZE) ], T3T_BLOCK_SIZE);
       idx += T3T_BLOCK_SIZE;
     }
   }
@@ -483,9 +474,9 @@ static uint16_t demoCeT3TUpdate(uint8_t *cmdData, uint8_t *rspData)
   rspData[idx++] = RFAL_NFCF_CMD_WRITE_WITHOUT_ENCRYPTION + 1;
 
   /* NFCID 2 bytes */
-  if( RFAL_BYTECMP( gNfcfNfcid, &cmdData[ RFAL_NFCF_LENGTH_LEN + RFAL_NFCF_CMD_LEN ], RFAL_NFCF_NFCID2_LEN ) == 0 )
+  if( ST_BYTECMP( gNfcfNfcid, &cmdData[ RFAL_NFCF_LENGTH_LEN + RFAL_NFCF_CMD_LEN ], RFAL_NFCF_NFCID2_LEN ) == 0 )
   {
-    RFAL_MEMCPY( &rspData[idx], gNfcfNfcid, RFAL_NFCF_NFCID2_LEN );
+    ST_MEMCPY( &rspData[idx], gNfcfNfcid, RFAL_NFCF_NFCID2_LEN );
     idx += RFAL_NFCF_NFCID2_LEN;
   }
   else
@@ -543,13 +534,13 @@ static uint16_t demoCeT3TUpdate(uint8_t *cmdData, uint8_t *rspData)
     if( blocknb[cnt] == 0x0000 )
     {
       /* Write information block */
-  RFAL_MEMCPY( InformationBlock, block, T3T_BLOCK_SIZE);
+      ST_MEMCPY( InformationBlock, block, T3T_BLOCK_SIZE);
       block += T3T_BLOCK_SIZE;
     }
     else
     {
       /* Read ndef block */
-  RFAL_MEMCPY( &ndefFile[2 + ((blocknb[cnt] - 1) * T3T_BLOCK_SIZE) ], block, T3T_BLOCK_SIZE);
+      ST_MEMCPY( &ndefFile[2 + ((blocknb[cnt] - 1) * T3T_BLOCK_SIZE) ], block, T3T_BLOCK_SIZE);
       block += T3T_BLOCK_SIZE;
     }
   }
@@ -576,10 +567,10 @@ void demoCeInit( uint8_t* nfcfNfcid )
 {
     if( nfcfNfcid != NULL )
     {
-    RFAL_MEMCPY( gNfcfNfcid, nfcfNfcid, RFAL_NFCF_NFCID2_LEN );
+        ST_MEMCPY( gNfcfNfcid, nfcfNfcid, RFAL_NFCF_NFCID2_LEN );
     }
 
-  RFAL_MEMCPY( ndefFile, (uint8_t *)demoNdefFile, demoNdefFileLen );
+    ST_MEMCPY( ndefFile, (uint8_t *)demoNdefFile, demoNdefFileLen );
     /* Update AIB Ln with actual NDEF length */
     InformationBlock[12] = demoNdefFile[0];
     InformationBlock[13] = demoNdefFile[1];
