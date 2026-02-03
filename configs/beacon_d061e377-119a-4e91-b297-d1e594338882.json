@@ -1,0 +1,21 @@
+{
+  "serialNumber": 36797,
+  "signatureKey": "kRiCf8t3d+lOuUT5yAb+nw==",
+  "totpKey": "38bKMWlt8mclTVYiICaTGw==",
+  "classroom": "7d207dda-1192-4025-8e18-7e53384f5d60",
+  "programVersion": "v1.0",
+  "_beaconId": "5+AVWHs7wSw=",
+  "_createdAt": "2026-02-03T18:21:29.926342Z",
+  "_cmake": {
+    "CMAC_KEY": "0x91,0x18,0x82,0x7f,0xcb,0x77,0x77,0xe9,0x4e,0xb9,0x44,0xf9,0xc8,0x06,0xfe,0x9f",
+    "TOTP_KEY": "0xdf,0xc6,0xca,0x31,0x69,0x6d,0xf2,0x67,0x25,0x4d,0x56,0x22,0x20,0x26,0x93,0x1b",
+    "BEACON_ID": "0xe7,0xe0,0x15,0x58,0x7b,0x3b,0xc1,0x2c",
+    "SERIAL_NUMBER": "36797"
+  },
+  "_hex": {
+    "cmac_key": "9118827fcb7777e94eb944f9c806fe9f",
+    "totp_key": "dfc6ca31696df267254d56222026931b",
+    "beacon_id": "e7e015587b3bc12c"
+  },
+  "id": "d061e377-119a-4e91-b297-d1e594338882"
+}
